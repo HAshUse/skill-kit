@@ -3,10 +3,10 @@
 Five skills for AI coding agents: `fast`, `looks-good`, `secure`, `scalable`, `reliable`.
 
 ## Install globally
-    npx skills add YOUR_GITHUB_USERNAME/skill-kit -g
+    npx skills add HAshUse/skill-kit -g
 
 ## Or give this prompt to your coding agent
-> Install all the skills from https://github.com/YOUR_GITHUB_USERNAME/skill-kit globally.
+> Install all the skills from https://github.com/HAshUse/skill-kit globally.
 > Read the README and each SKILL.md first. Then copy every folder in `skills/` into your own
 > user-level skills directory (check your documentation for the path). Do not overwrite an
 > existing skill without asking. When done, list what you installed and where.
